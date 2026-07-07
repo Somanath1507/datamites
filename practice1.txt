@@ -1,3 +1,5 @@
-apple
-mango
-orange
+Monkey
+cat
+tiger
+dog
+
